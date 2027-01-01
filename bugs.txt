@@ -1,0 +1,17 @@
+1. Revival of Test Subject retains boss buffs of the previous phases
+Expected: for all reviving enemies, all buffs and debuffs should clear on revival
+
+2. Segments of Decimillipede revive before the other segments self-destruct
+Expected: when all enemies in battle are dead, prevent revival
+
+3. Reviving sets the max hp to the inf value we assigned for negative health phase
+Expected: reviving should set hp to what it was before
+
+4. When the player is about to be eaten by The Insatiable after their turn and kills it, The Insatiable skips self-destruct and devours the player
+Expected: Self destruct preventing devour
+
+5. When Axebot is killed, the restock and intent is delayed by one turn. Similarly, when killing one claw of Kaiser Crab, the other claw's plating is delayed by one turn
+Expected: Axebot should not go into negative health unless it is the last in stock; Kaiser Crab's other claw should apply plating the same turn the first claw is killed. Fixing other such enemies should be same as Kaiser Crab
+
+6. When an enemy applies a debuff to a player and is killed, the debuff remains until self destruction (e.g. when Ghost Knight applies the all cards become ethereal debuff, and the player kills it, the player's cards still exhaust in the same turn as killing it)
+Expected: When enemies enter negative health, remove all player debuffs that should be removed when it is killed

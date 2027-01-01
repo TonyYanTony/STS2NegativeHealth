@@ -1,0 +1,30 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Publish & Launch Mod",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "dotnet publish && \"/mnt/Data/SteamLibrary/steamapps/common/Slay the Spire 2/SlayTheSpire2\"",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "Publish Release Zip",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "bash \"${workspaceFolder}/scripts/package-release.sh\"",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "Publish & Debug StS2",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "publish",
+            "program": "/mnt/Data/SteamLibrary/steamapps/common/Slay the Spire 2/SlayTheSpire2",
+            "args": [],
+            "cwd": "/mnt/Data/SteamLibrary/steamapps/common/Slay the Spire 2",
+            "console": "internalConsole",
+            "stopAtEntry": false
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "id": "NegativeHealth",
+  "name": "NegativeHealth",
+  "author": "Tony",
+  "description": "Enemies enter negative HP when overkilled, watch big number go.",
+  "version": "v1.0.1",
+  "min_game_version": "0.107.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [
+    {"id": "BaseLib", "min_version": "3.4.10"}
+  ],
+  "affects_gameplay": true
+}
