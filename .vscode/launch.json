@@ -25,6 +25,42 @@
             "cwd": "/mnt/Data/SteamLibrary/steamapps/common/Slay the Spire 2",
             "console": "internalConsole",
             "stopAtEntry": false
+        },
+        // Offline multiplayer testing: --fastmp forces PlatformType.None, so
+        // the host starts a local ENet server on 127.0.0.1:33771 instead of a
+        // Steam lobby — no internet, no relay, no lobby server involved.
+        // Host: main menu -> Multiplayer -> Host.
+        // Client: main menu -> Multiplayer -> Join (auto-connects to
+        // 127.0.0.1:33771; window title becomes "Slay The Spire 2 (Client)").
+        // NOTE: both instances share ~/.local/share/SlayTheSpire2 — switch the
+        // client to a different save slot first so they don't overwrite each
+        // other's multiplayer save. Both instances' entries interleave in the
+        // same godot.log.
+        {
+            "name": "MP Host (offline)",
+            "type": "node-terminal",
+            "request": "launch",
+            "preLaunchTask": "publish",
+            "command": "\"/mnt/Data/SteamLibrary/steamapps/common/Slay the Spire 2/SlayTheSpire2\" --fastmp",
+            "cwd": "/mnt/Data/SteamLibrary/steamapps/common/Slay the Spire 2"
+        },
+        {
+            "name": "MP Client (offline)",
+            "type": "node-terminal",
+            "request": "launch",
+            "preLaunchTask": "publish",
+            "command": "\"/mnt/Data/SteamLibrary/steamapps/common/Slay the Spire 2/SlayTheSpire2\" --fastmp --clientId 1000",
+            "cwd": "/mnt/Data/SteamLibrary/steamapps/common/Slay the Spire 2"
+        }
+    ],
+    "compounds": [
+        {
+            "name": "MP Test Both (offline)",
+            "configurations": [
+                "MP Host (offline)",
+                "MP Client (offline)"
+            ],
+            "stopAll": true
         }
     ]
 }

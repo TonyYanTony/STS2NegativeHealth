@@ -2,6 +2,8 @@ using System.Reflection;
 using Godot;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Modding;
+using BaseLib.Config;
+using NegativeHealth.NegativeHealthCode.Config;
 
 namespace NegativeHealth.NegativeHealthCode;
 
@@ -16,6 +18,8 @@ public partial class MainFile : Node
     public static void Initialize()
     {
         Logger.Info("NegativeHealth: Initialize called.");
+
+        ModConfigRegistry.Register(ModId, new NegativeHealthConfig());
 
         var assembly = Assembly.GetExecutingAssembly();
 

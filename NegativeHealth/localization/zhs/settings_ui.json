@@ -1,0 +1,16 @@
+{
+  "NEGATIVEHEALTH.mod_title": "负血量",
+  "NEGATIVEHEALTH-HEALTH_BAR_STYLE.title": "负血条样式",
+  "NEGATIVEHEALTH-HEALTH_BAR_STYLE.ExtendingTrail": "反向延伸",
+  "NEGATIVEHEALTH-HEALTH_BAR_STYLE.LayeredFill": "分层填充",
+  "NEGATIVEHEALTH-HEALTH_BAR_STYLE.NoTrail": "无",
+  "NEGATIVEHEALTH-TRAIL_COLOR.title": "负血条颜色",
+  "NEGATIVEHEALTH-LAYER_COLOR1.title": "分层颜色 1",
+  "NEGATIVEHEALTH-LAYER_COLOR1.hover.desc": "第一层：从 0 填充到 -1x 最大生命。",
+  "NEGATIVEHEALTH-LAYER_COLOR2.title": "分层颜色 2",
+  "NEGATIVEHEALTH-LAYER_COLOR2.hover.desc": "第二层：从 -1x 填充到 -3x 最大生命。",
+  "NEGATIVEHEALTH-LAYER_COLOR3.title": "分层颜色 3",
+  "NEGATIVEHEALTH-LAYER_COLOR3.hover.desc": "第三层：从 -3x 填充到 -7x 最大生命。",
+  "NEGATIVEHEALTH-LAYER_COLOR4.title": "分层颜色 4",
+  "NEGATIVEHEALTH-LAYER_COLOR4.hover.desc": "第四层：从 -7x 填充到 -15x 最大生命，之后四色按顺序循环。"
+}

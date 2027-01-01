@@ -91,8 +91,23 @@ public static class EarlyDeathEvent
     // run at the real death; everything else is a pure observer.
     private static bool MustWaitForRealDeath(AbstractModel model, Creature creature)
     {
-        return ReferenceEquals(model, creature.Monster)
-            || (model is PowerModel power && ReferenceEquals(power.Owner, creature));
+        if (ReferenceEquals(model, creature.Monster))
+        {
+            return true;
+        }
+
+        if (model is PowerModel power && ReferenceEquals(power.Owner, creature))
+        {
+            // Impaled arrows pop out when their host dies, and for the
+            // player that moment is the downed hit. Dislodging only returns
+            // the arrow to the player and runs observer hooks (Twine block,
+            // Yah energy), so nothing about it needs the real death. The
+            // power also removes itself, and AlreadyTold keeps the real
+            // death from running it a second time.
+            return power is not ImpaledPower;
+        }
+
+        return false;
     }
 
     public static bool WasAlreadyTold(AbstractModel listener, Creature creature)

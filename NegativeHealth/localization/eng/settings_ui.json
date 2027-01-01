@@ -1,0 +1,16 @@
+{
+  "NEGATIVEHEALTH.mod_title": "Negative Health",
+  "NEGATIVEHEALTH-HEALTH_BAR_STYLE.title": "Negative health bar style",
+  "NEGATIVEHEALTH-HEALTH_BAR_STYLE.ExtendingTrail": "Backwards Extending",
+  "NEGATIVEHEALTH-HEALTH_BAR_STYLE.LayeredFill": "Multilayer fill",
+  "NEGATIVEHEALTH-HEALTH_BAR_STYLE.NoTrail": "None",
+  "NEGATIVEHEALTH-TRAIL_COLOR.title": "Negative bar color",
+  "NEGATIVEHEALTH-LAYER_COLOR1.title": "Layer color 1",
+  "NEGATIVEHEALTH-LAYER_COLOR1.hover.desc": "First layer: fills from 0 to -1x max HP.",
+  "NEGATIVEHEALTH-LAYER_COLOR2.title": "Layer color 2",
+  "NEGATIVEHEALTH-LAYER_COLOR2.hover.desc": "Second layer: fills from -1x to -3x max HP.",
+  "NEGATIVEHEALTH-LAYER_COLOR3.title": "Layer color 3",
+  "NEGATIVEHEALTH-LAYER_COLOR3.hover.desc": "Third layer: fills from -3x to -7x max HP.",
+  "NEGATIVEHEALTH-LAYER_COLOR4.title": "Layer color 4",
+  "NEGATIVEHEALTH-LAYER_COLOR4.hover.desc": "Fourth layer: fills from -7x to -15x max HP; after that the four colors repeat in order."
+}
